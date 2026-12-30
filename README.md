@@ -12,39 +12,31 @@
 
 
 ## Projects
-
-### [Orion](https://github.com/Neel-Aiprog/ERakshak)
-An OSINT platform that gathers information from seed identifiers such as a name, email or username, links related records and produces an exportable intelligence report. Built as a team for the E-Rakshak Hackathon; I designed the architecture and built the entity resolution engine.<br>
-[Repository](https://github.com/Neel-Aiprog/ERakshak)
-
-### [RegWatch](https://github.com/Neel-Aiprog/RegWatch_SurakshaCanara)
-An offline, multi-agent pipeline that reads RBI, SEBI and MCA circulars, extracts compliance obligations and suggests which department should handle each one for human review. Built as a team; I designed the architecture.<br>
-[Repository](https://github.com/Neel-Aiprog/RegWatch_SurakshaCanara)
-
-### [Traffic Watch](https://github.com/Neel-Aiprog/Traffic_Watch)
-Predicts how severe a Bengaluru traffic incident is likely to be and explains each prediction, with a FastAPI backend and a React dashboard.<br>
-[Repository](https://github.com/Neel-Aiprog/Traffic_Watch)
-
-### [Gen-AI Content Platform](https://github.com/Neel-Aiprog/Gen_AI_Content_Creation)
-Generates blogs, tweets and scripts, with image suggestions, an editor and PDF export. Built as a team using Django, Next.js and LangChain.<br>
-[Repository](https://github.com/Neel-Aiprog/Gen_AI_Content_Creation) · [Live demo](https://gen-ai-content-creation.vercel.app/)
-
-### [Oceanic](https://oceanic-project.vercel.app/)
-An ocean exploration platform with interactive maps, a simulation game and authentication, built with Next.js and TypeScript.<br>
-[Live demo](https://oceanic-project.vercel.app/)
-
-
-## GitHub Stats 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=neel-aiprog&theme=github-dark&mode=dark" alt="neel-aiprog's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=neel-aiprog&theme=nightowl&hide_border=true&cache_seconds=86400" alt="neel-aiprog's GitHub Streak" width="49%" />
+  <a href="https://github.com/Neel-Aiprog/ERakshak"><img src="./orion.svg" width="400" alt="Orion repository" /></a>
+  <a href="https://github.com/Neel-Aiprog/RegWatch_SurakshaCanara"><img src="./regwatch.svg" width="400" alt="RegWatch repository" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Neel-Aiprog/Traffic_Watch"><img src="./traffic.svg" width="400" alt="Traffic Watch repository" /></a>
+  <a href="https://github.com/Neel-Aiprog/Gen_AI_Content_Creation"><img src="./genai.svg" width="400" alt="Gen-AI Content Platform repository" /></a>
+</p>
+<p align="center">
+  <a href="https://oceanic-project.vercel.app/"><img src="./oceanic.svg" width="400" alt="Oceanic live demo" /></a>
+</p>
+<p align="center">Select a card to open it. Live demos: <a href="https://gen-ai-content-creation.vercel.app/">Gen-AI Content Platform</a> · <a href="https://oceanic-project.vercel.app/">Oceanic</a></p>
+
+
+## GitHub Stats
+<p align="center">
+  <img src="./stats.svg" alt="28 public repositories, 15 forks, 5 merged GSSoC pull requests" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=neel-aiprog&theme=nightowl&hide_border=true&cache_seconds=86400" alt="neel-aiprog's GitHub Streak" width="60%" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=neel-aiprog&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=neel-aiprog&theme=github-dark&mode=dark" alt="Neel Mhaske's GitHub Trophies" />
 </p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=neel-aiprog&theme=github-dark&mode=dark" alt="neel-aiprog's Activity Graph" />
@@ -86,4 +78,3 @@ An ocean exploration platform with interactive maps, a simulation game and authe
 <div align="center">
   <!---->
 </div>
-
