@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#9D174D"/></linearGradient><clipPath id="c"><rect width="820" height="160" rx="18"/></clipPath></defs>
+<style>@keyframes f{0%,100%{transform:translate(0,0)}50%{transform:translate(-12px,10px)}}.o{animation:f 6s ease-in-out infinite}</style>
+<g clip-path="url(#c)"><rect width="820" height="160" fill="url(#g)"/><circle class="o" cx="795" cy="20" r="70" fill="#fff" opacity="0.12"/></g>
+<text x="30" y="36" font-size="18" fill="#fff" font-weight="700">On GitHub</text>
+<text x="790" y="36" font-size="12" fill="#fff" text-anchor="end" opacity="0.75">as of December 2026</text>
+<text x="150" y="103" font-size="46" fill="#fff" font-weight="800" text-anchor="middle">28</text>
+<text x="150" y="132" font-size="14" fill="#fff" text-anchor="middle" opacity="0.85">public repositories</text>
+<text x="410" y="103" font-size="46" fill="#fff" font-weight="800" text-anchor="middle">15</text>
+<text x="410" y="132" font-size="14" fill="#fff" text-anchor="middle" opacity="0.85">forks</text>
+<text x="670" y="103" font-size="46" fill="#fff" font-weight="800" text-anchor="middle">5</text>
+<text x="670" y="132" font-size="14" fill="#fff" text-anchor="middle" opacity="0.85">merged GSSoC pull requests</text>
+</svg>
